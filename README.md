@@ -1,7 +1,7 @@
 
 ### Hi, I'm Madhu Roshan 👋
 
-Full-stack developer experienced in Java, Go, microservices architecture, Linux systems, Next.js, and the MERN stack.
+Full-stack developer experienced in Java, Go, Microservices architecture, Linux systems, React.
 
 I enjoy building scalable systems, learning new technologies, and collaborating on meaningful projects.
 
@@ -9,6 +9,7 @@ I enjoy building scalable systems, learning new technologies, and collaborating 
 - 🐹 Go
 - 🧩 Microservices Architecture
 - 🐧 Linux
+- ⚛️ React
 
 ### Reach Me
 
